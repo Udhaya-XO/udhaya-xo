@@ -1,42 +1,49 @@
 # Udhaya Prasath N
 
-**Cloud & DevOps | Business Analysis | Computer Science & Design Graduate (2026)**
+**Cloud & DevOps · Business Analysis · Computer Science & Design Graduate (2026)**
 
-Bannari Amman Institute of Technology · Open to entry-level opportunities in Bengaluru and Coimbatore.
+Bannari Amman Institute of Technology | Open to entry-level roles in Bengaluru and Coimbatore
 
-I focus on reliable cloud infrastructure, automated delivery, and practical business process improvement.
+I’m interested in reliable cloud infrastructure, automated software delivery, and improving business processes through data and technology.
 
-## Featured projects
+## Project portfolio
 
 ### Cloud & DevOps
 
-| Project | What it demonstrates |
+| Project | Focus |
 | --- | --- |
-| [Node.js CI/CD Pipeline](https://github.com/DINO-XO/nodejs-demo-app) | GitHub Actions, Docker, automated HTTP testing |
-| [AWS Private Storage Architecture](case-studies/aws-private-storage.md) | VPC, EC2, S3 gateway endpoint, IAM; architecture and validation plan |
+| [AWS Private Storage Access](https://github.com/Udhaya-XO/aws-private-storage) | VPC, S3 gateway endpoint, IAM and private networking design |
+| [Node.js CI/CD Pipeline](https://github.com/Udhaya-XO/nodejs-cicd-pipeline) | GitHub Actions, Docker and automated testing |
 
-### Business analysis & application development
+### Business analysis
 
-| Project | What it demonstrates |
+| Project | Focus |
 | --- | --- |
-| [EduDesk – Student Support Ticket System](https://github.com/DINO-XO/HR) | Ticket workflows, SLA tracking, service KPIs and reporting |
-| [Medical Lab Booking – Backend](https://github.com/DINO-XO/MEDICAL-LAB-BOOKING) | Java, Spring Boot, REST APIs and MySQL |
-| [Medical Lab Booking – Frontend](https://github.com/DINO-XO/MEDICAL-LAB-FRONT) | React, role-based navigation and booking workflows |
-| [Personal Portfolio](https://github.com/DINO-XO/Portfolio) | React, Vite, Tailwind CSS and responsive presentation |
+| [EduDesk – Business Analysis](https://github.com/Udhaya-XO/edudesk-business-analysis) | Ticket workflows, business requirements, SLA measures and UAT planning |
 
-Original source repositories are linked from the earlier DINO-XO portfolio. The AWS architecture is a learning case study, not a live deployment.
+### Application development
 
-## Skills
+| Project | Focus |
+| --- | --- |
+| [Medical Lab Booking – Backend](https://github.com/Udhaya-XO/medical-lab-backend) | Java, Spring Boot, REST APIs and relational data |
+| [Medical Lab Booking – Frontend](https://github.com/Udhaya-XO/medical-lab-frontend) | React, patient and technician workflows |
+| [Personal Portfolio](https://github.com/Udhaya-XO/personal-portfolio) | React, responsive design and project presentation |
 
-| Cloud & DevOps | Business & Data | Development |
+Each repository contains its own overview and documentation. The AWS and EduDesk repositories include portfolio design and analysis deliverables; verification and original-source provenance are documented in each repository.
+
+## Technical skills
+
+| Cloud & DevOps | Business & Data | Application Development |
 | --- | --- | --- |
 | AWS EC2, S3, VPC, IAM, CloudWatch | SQL, Excel, data validation | Java, Spring Boot, REST APIs |
 | Git, GitHub; learning Linux, Bash, Docker, GitHub Actions and Terraform | Process analysis, reporting, Figma | React, MySQL |
 
-## Education & training
+## Education & learning
 
-- B.E. Computer Science and Design, Bannari Amman Institute of Technology (2026)
-- AWS training, Java Home (2026)
-- Java Basics, HackerRank (2026)
+- B.E. Computer Science and Design — Bannari Amman Institute of Technology, 2026
+- AWS training — Java Home, 2026
+- Java Basics — HackerRank, 2026
 
-[LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/)
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [GitHub repositories](https://github.com/Udhaya-XO?tab=repositories)
