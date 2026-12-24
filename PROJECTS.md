@@ -47,6 +47,8 @@ Push / manual run → Node.js setup → Automated test command
 | [Backend entry point](https://github.com/DINO-XO/HR/blob/main/server/index.js) | API routing for tickets, users, statistics, notifications and SLA management |
 | [Backend package configuration](https://github.com/DINO-XO/HR/blob/main/server/package.json) | Express, SQLite and authentication libraries |
 
+**Detailed business analysis:** [See the process map, KPI dictionary, user stories and proposed UAT checklist](case-studies/edudesk-business-analysis.md).
+
 **Business-analysis lens:** define the ticket lifecycle, acceptance criteria for status transitions, SLA adherence, ticket age distribution, resolution time, and workload balancing. These are meaningful measures for a support team.
 
 **Scope:** Prototype / development source. The existing README includes demo accounts; never use sample credentials or real student data in a live deployment. Production security and deployment have not been established here.
