@@ -1,62 +1,54 @@
+![Udhaya Prasath N | Cloud & DevOps | Business Analysis](assets/profile-banner.svg)
+
 # Udhaya Prasath N
 
-**Cloud & DevOps · Business Analysis · Computer Science & Design Graduate (2026)**
+**B.E. Computer Science & Design (2026) · Bannari Amman Institute of Technology**
 
-Bannari Amman Institute of Technology | Open to entry-level opportunities
+I’m interested in dependable cloud infrastructure, automated delivery, and turning business requirements into practical technology solutions. My portfolio combines cloud architecture, software projects and evidence-based process analysis.
 
-I’m interested in reliable cloud infrastructure, automated software delivery, and improving business processes through data and technology.
+[LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [All repositories](https://github.com/Udhaya-XO?tab=repositories) · [Portfolio website source](https://github.com/Udhaya-XO/personal-portfolio)
+
+---
+
+## Featured work
+
+Start with these three projects to see how I approach infrastructure, automation and business workflows.
+
+| Project | What it demonstrates | Evidence |
+| :--- | :--- | :--- |
+| **[AWS Private Storage Access](https://github.com/Udhaya-XO/aws-private-storage)** | VPC, private EC2 connectivity, S3 gateway endpoint and IAM | Architecture diagram, security design and proposed lab validation |
+| **[Node.js CI/CD Pipeline](https://github.com/Udhaya-XO/nodejs-cicd-pipeline)** | Automated testing, GitHub Actions and Docker packaging | Original source; local HTTP test passed |
+| **[EduDesk Business Analysis](https://github.com/Udhaya-XO/edudesk-business-analysis)** | Requirements, support workflows, SLA tracking and operational reporting | Process map, independently checked synthetic KPIs and proposed UAT |
+
+### More projects
+
+| Project | What it demonstrates | Evidence |
+| :--- | :--- | :--- |
+| [Medical Lab Booking – Backend](https://github.com/Udhaya-XO/medical-lab-backend) | Java, Spring Boot, REST APIs and relational data | Curated source and API documentation; build not yet verified |
+| [Medical Lab Booking – Frontend](https://github.com/Udhaya-XO/medical-lab-frontend) | React, patient/technician workflows and API integration | Production build and lint checks passed |
+| [Personal Portfolio](https://github.com/Udhaya-XO/personal-portfolio) | React, intuitive navigation and responsive UI | Reviewed source; production build passed |
+
+Project READMEs describe scope, original-source attribution, setup and verification. Architecture and analysis deliverables are clearly distinguished from executed tests; no production deployments are claimed.
+
+---
+
+## Technical toolkit
+
+| Area | Foundational knowledge and project practice | Currently developing |
+| :--- | :--- | :--- |
+| **Cloud & infrastructure** | AWS VPC, EC2, S3, IAM, CloudWatch | Linux, Bash, Terraform |
+| **DevOps** | Git, GitHub, CI/CD pipeline concepts | Docker, GitHub Actions |
+| **Business & data** | SQL, Excel, data validation, reporting, process analysis, Figma | KPI design and UAT planning |
+| **Applications** | Java, Spring Boot, REST APIs, React, MySQL | Application testing and integration |
+
+## Education & training
+
+- **B.E. Computer Science and Design**, Bannari Amman Institute of Technology (2026)
+- **AWS training**, Java Home (2026)
+- **Java Basics**, HackerRank (2026)
 
 ## Career focus
 
-Cloud Support Engineer · Junior Cloud / DevOps Engineer · Business Analyst · Product Analyst · Business Operations
+Open to entry-level Cloud Support, Cloud Engineering, DevOps, Business Analyst, Product Analyst and Business Operations opportunities.
 
-## Project portfolio
-
-### Cloud & DevOps
-
-| Project | Focus |
-| --- | --- |
-| [AWS Private Storage Access](https://github.com/Udhaya-XO/aws-private-storage) | VPC, S3 gateway endpoint, IAM and private networking design |
-| [Node.js CI/CD Pipeline](https://github.com/Udhaya-XO/nodejs-cicd-pipeline) | GitHub Actions, Docker and automated testing |
-
-### Business analysis
-
-| Project | Focus |
-| --- | --- |
-| [EduDesk – Business Analysis](https://github.com/Udhaya-XO/edudesk-business-analysis) | Ticket workflows, business requirements, SLA measures and UAT planning |
-
-### Application development
-
-| Project | Focus |
-| --- | --- |
-| [Medical Lab Booking – Backend](https://github.com/Udhaya-XO/medical-lab-backend) | Java, Spring Boot, REST APIs and relational data |
-| [Medical Lab Booking – Frontend](https://github.com/Udhaya-XO/medical-lab-frontend) | React, patient and technician workflows |
-| [Personal Portfolio](https://github.com/Udhaya-XO/personal-portfolio) | React, responsive design and project presentation |
-
-Each repository contains its own overview and documentation. The AWS and EduDesk repositories include portfolio design and analysis deliverables; verification and original-source provenance are documented in each repository.
-
-## Project verification highlights
-
-- Node.js: local automated HTTP test passed.
-- Medical Lab frontend: production build and lint checks passed.
-- Personal portfolio: production build passed.
-- EduDesk: synthetic dataset and KPI calculations independently checked; proposed UAT documented.
-
-The project READMEs distinguish tested results from architecture proposals and work still requiring validation.
-
-## Technical skills
-
-| Cloud & DevOps | Business & Data | Application Development |
-| --- | --- | --- |
-| AWS EC2, S3, VPC, IAM, CloudWatch | SQL, Excel, data validation | Java, Spring Boot, REST APIs |
-| Git, GitHub; learning Linux, Bash, Docker, GitHub Actions and Terraform | Process analysis, reporting, Figma | React, MySQL |
-
-## Education & learning
-
-- B.E. Computer Science and Design — Bannari Amman Institute of Technology, 2026
-- AWS training — Java Home, 2026
-- Java Basics — HackerRank, 2026
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [GitHub repositories](https://github.com/Udhaya-XO?tab=repositories)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [Explore GitHub projects](https://github.com/Udhaya-XO?tab=repositories)
