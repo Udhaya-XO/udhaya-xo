@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc">
+  <title id="title">Udhaya Prasath N — Professional portfolio</title>
+  <desc id="desc">A navy and teal banner identifying Udhaya Prasath N, a 2026 engineering graduate interested in cloud, DevOps and business analysis. An abstract network connects three focus areas: cloud, automation and analysis.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0A1422"/>
+      <stop offset="1" stop-color="#143D4A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop stop-color="#30D5C8"/>
+      <stop offset="1" stop-color="#AEE6B8"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#BDE9E4" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="284" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="284" fill="url(#background)"/>
+    <rect x="770" width="430" height="284" fill="url(#grid)"/>
+    <circle cx="1195" cy="-18" r="190" fill="#51C5BC" opacity=".065"/>
+    <circle cx="1140" cy="290" r="135" fill="#AEE6B8" opacity=".045"/>
+    <path d="M731 0L796 284" stroke="#9CE6D9" stroke-opacity=".18" stroke-width="2"/>
+    <rect x="48" y="45" width="46" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="48" y="79" fill="#9EDBD8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO · 2026</text>
+    <text x="48" y="139" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing="-.9">Udhaya Prasath N</text>
+    <text x="50" y="180" fill="#8DE4D4" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="600">Cloud &amp; DevOps  /  Business Analysis</text>
+    <text x="50" y="220" fill="#C9D7E1" font-family="Arial,Helvetica,sans-serif" font-size="18">Open to entry-level opportunities</text>
+    <g transform="translate(793 35)">
+      <path d="M63 53H159L208 107H284M159 53L208 161H284M208 107V161" fill="none" stroke="#78D8CD" stroke-opacity=".58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="159" cy="53" r="5" fill="#C1F1D8"/>
+      <circle cx="208" cy="107" r="5" fill="#78D8CD"/>
+      <circle cx="208" cy="161" r="5" fill="#78D8CD"/>
+      <rect x="8" y="24" width="112" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
+      <path d="M35 52c0-6 5-12 12-12 5 0 8 2 11 6 7-2 13 2 13 8 0 6-4 10-10 10H43c-5 0-8-5-8-12z" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linejoin="round"/>
+      <text x="79" y="57" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">CLOUD</text>
+      <rect x="255" y="78" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
+      <path d="M272 102h13m-7-6 7 6-7 6m11 4h12" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="334" y="112" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">AUTOMATE</text>
+      <rect x="255" y="132" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
+      <path d="M273 170v-10m8 10v-16m8 16v-23m8 23v-28" fill="none" stroke="#9AE7DD" stroke-width="3" stroke-linecap="round"/>
+      <text x="335" y="166" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">ANALYZE</text>
+    </g>
+    <rect x="0" y="278" width="1200" height="6" fill="url(#accent)"/>
+  </g>
+</svg>
