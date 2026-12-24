@@ -89,6 +89,6 @@ Push / manual run → Node.js setup → Automated test command
 
 ## Further project evidence
 
-The AWS private-storage and hospital SQL reporting exercises are described in the [profile README](README.md). Their dedicated source repositories or artifacts are not linked here until the original files are available.
+The [AWS private-storage architecture and validation plan](case-studies/aws-private-storage.md) documents the learning exercise. The hospital SQL reporting exercise is described in the [profile README](README.md). Their original source repositories or deployment artifacts are not linked here until those files are available.
 
 *This portfolio overview describes the linked source and its documented scope. It does not claim production deployments, customer usage, or independently verified build results beyond the specific local test noted above.*
