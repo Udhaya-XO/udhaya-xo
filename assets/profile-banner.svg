@@ -27,19 +27,19 @@
     <text x="50" y="180" fill="#8DE4D4" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="600">Cloud &amp; DevOps  /  Business Analysis</text>
     <text x="50" y="220" fill="#C9D7E1" font-family="Arial,Helvetica,sans-serif" font-size="18">Open to entry-level opportunities</text>
     <g transform="translate(793 35)">
-      <path d="M63 53H159L208 107H284M159 53L208 161H284M208 107V161" fill="none" stroke="#78D8CD" stroke-opacity=".58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M63 53H159L208 107H284M159 53L208 173H284M208 107V173" fill="none" stroke="#78D8CD" stroke-opacity=".58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="159" cy="53" r="5" fill="#C1F1D8"/>
       <circle cx="208" cy="107" r="5" fill="#78D8CD"/>
-      <circle cx="208" cy="161" r="5" fill="#78D8CD"/>
+      <circle cx="208" cy="173" r="5" fill="#78D8CD"/>
       <rect x="8" y="24" width="112" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
-      <path d="M35 52c0-6 5-12 12-12 5 0 8 2 11 6 7-2 13 2 13 8 0 6-4 10-10 10H43c-5 0-8-5-8-12z" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linejoin="round"/>
-      <text x="79" y="57" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">CLOUD</text>
+      <path d="M23 54c0-5 4-9 9-9 4 0 7 2 9 5 5-1 10 2 10 7 0 5-4 8-8 8H31c-5 0-8-4-8-11z" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linejoin="round"/>
+      <text x="83" y="58" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">CLOUD</text>
       <rect x="255" y="78" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
       <path d="M272 102h13m-7-6 7 6-7 6m11 4h12" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="334" y="112" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">AUTOMATE</text>
-      <rect x="255" y="132" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
-      <path d="M273 170v-10m8 10v-16m8 16v-23m8 23v-28" fill="none" stroke="#9AE7DD" stroke-width="3" stroke-linecap="round"/>
-      <text x="335" y="166" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">ANALYZE</text>
+      <rect x="255" y="145" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
+      <path d="M273 182v-10m8 10v-16m8 16v-23m8 23v-28" fill="none" stroke="#9AE7DD" stroke-width="3" stroke-linecap="round"/>
+      <text x="335" y="179" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">ANALYZE</text>
     </g>
     <rect x="0" y="278" width="1200" height="6" fill="url(#accent)"/>
   </g>
