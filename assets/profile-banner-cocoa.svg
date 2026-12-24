@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="title desc">
+<title id="title">Udhaya Prasath N — Full-stack, Cloud &amp; DevOps, Business Analysis</title>
+<desc id="desc">A warm cocoa and beige portfolio banner with three equally emphasized disciplines: full-stack development, cloud and DevOps, and business analysis. Animated connections illustrate collaboration between these areas.</desc>
+<defs>
+  <clipPath id="frame"><rect width="1200" height="336" rx="19"/></clipPath>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#785641" stroke-width=".65" opacity=".55"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#302219"/><stop offset="1" stop-color="#4B3325"/></linearGradient>
+  <style>
+    .pulse{animation:pulse 5.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .flow{stroke-dasharray:4 12;animation:flow 7s linear infinite}
+    .cursor{animation:pulse 3.8s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes flow{to{stroke-dashoffset:-96}}
+    @media(prefers-reduced-motion:reduce){.flow,.pulse,.cursor{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="336" fill="url(#bg)"/>
+  <rect x="731" y="0" width="469" height="336" fill="url(#grid)"/>
+  <path d="M727 0V336" stroke="#8F6C50" stroke-opacity=".8"/>
+  <rect x="0" width="7" height="336" fill="#F3D5AC"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="500" letter-spacing="1.8">
+    <rect x="43" y="40" width="28" height="28" rx="7" fill="#F3D5AC"/>
+    <path d="M50 47v9c0 3 2 5 6 5s6-2 6-5v-9M65 47v14" stroke="#3B291E" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <text x="83" y="59" fill="#E6C7A4">UDHAYA-XO / PORTFOLIO</text>
+    <text x="683" y="60" text-anchor="end" fill="#D4B899">2026</text>
+  </g>
+  <text x="43" y="132" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#FFF5E8">Udhaya Prasath N</text>
+  <text x="47" y="177" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="600" letter-spacing="-.3" fill="#F3D5AC">Full-Stack · Cloud &amp; DevOps · Business Analysis</text>
+  <text x="47" y="216" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#E8D4BF">Connecting software, infrastructure and business insight.</text>
+  <line x1="46" y1="249" x2="682" y2="249" stroke="#88664E"/>
+  <g font-family="ui-monospace,Consolas,Liberation Mono,monospace" font-size="13" font-weight="500" letter-spacing=".4">
+    <text x="47" y="278" fill="#DCC5A9">JAVA / REACT</text>
+    <circle cx="229" cy="274" r="2.5" fill="#B99B7E"/>
+    <text x="244" y="278" fill="#E6CEB4">AWS / CI-CD</text>
+    <circle cx="413" cy="274" r="2.5" fill="#B99B7E"/>
+    <text x="428" y="278" fill="#E6CEB4">SQL / WORKFLOWS</text>
+  </g>
+  <g transform="translate(760 38)">
+    <rect width="397" height="260" rx="13" fill="#35251C" stroke="#9D785A" stroke-width="1.2"/>
+    <rect width="397" height="39" rx="13" fill="#5B402E"/>
+    <path d="M0 39H397" stroke="#927052"/>
+    <g fill="#BB9876"><circle cx="17" cy="19" r="4"/><circle cx="31" cy="19" r="4"/><circle cx="45" cy="19" r="4"/></g>
+    <text x="70" y="24" fill="#E3C9AB" font-family="ui-monospace,Consolas,Liberation Mono,monospace" font-size="12">~/project-workbench</text>
+    <text x="378" y="24" text-anchor="end" fill="#F3D5AC" font-family="ui-monospace,Consolas,monospace" font-size="11">v.02</text>
+    <g transform="translate(20 58)">
+      <text x="0" y="0" fill="#D5B99B" font-size="11" font-family="ui-monospace,Consolas,monospace" letter-spacing="1">CONNECTED DISCIPLINES</text>
+      <path d="M47 69H178 M263 69V135H178 M178 69V135" stroke="#A67B55" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+      <path class="flow" d="M47 69H178H263V135H178" stroke="#F3D5AC" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <g transform="translate(0 31)">
+        <rect width="95" height="76" rx="8" fill="#58402F" stroke="#A88463"/>
+        <rect x="12" y="12" width="24" height="19" rx="3" fill="none" stroke="#F3D5AC" stroke-width="1.6"/>
+        <path d="M12 18H36M16 15H19" stroke="#F3D5AC" stroke-width=".9"/>
+        <text x="12" y="48" fill="#FFF5E8" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">BUILD</text>
+        <text x="12" y="63" fill="#E5C8A9" font-family="ui-monospace,Consolas,monospace" font-size="11">Java + React</text>
+      </g>
+      <g transform="translate(132 31)">
+        <rect width="95" height="76" rx="8" fill="#58402F" stroke="#A88463"/>
+        <path d="M14 26h24c6 0 8-8 2-11-2-1-4-1-6 0-2-8-12-8-15-2-6-2-10 6-5 13z" stroke="#F3D5AC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <text x="12" y="48" fill="#FFF5E8" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">CLOUD</text>
+        <text x="12" y="63" fill="#E5C8A9" font-family="ui-monospace,Consolas,monospace" font-size="11">AWS · CI/CD</text>
+      </g>
+      <g transform="translate(252 31)">
+        <rect width="104" height="76" rx="8" fill="#58402F" stroke="#A88463"/>
+        <path d="M12 31V12M12 31H41M19 27V21M27 27V17M35 27V12" fill="none" stroke="#F3D5AC" stroke-width="2" stroke-linecap="round"/>
+        <path d="M17 18L25 14 34 9" stroke="#F3D5AC" stroke-width="1" fill="none" opacity=".65"/>
+        <text x="12" y="48" fill="#FFF5E8" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">ANALYZE</text>
+        <text x="12" y="63" fill="#E5C8A9" font-family="ui-monospace,Consolas,monospace" font-size="11">SQL · KPIs</text>
+      </g>
+      <rect x="108" y="126" width="142" height="38" rx="7" fill="#6C4A32" stroke="#A67B55"/>
+      <circle cx="122" cy="145" r="4" fill="#F3D5AC" class="pulse"/>
+      <text x="132" y="149" fill="#F7D9AE" font-family="ui-monospace,Consolas,monospace" font-size="11">LEARN &amp; ITERATE</text>
+      <text x="0" y="183" fill="#E1C3A4" font-family="ui-monospace,Consolas,monospace" font-size="11">$ solve with purpose<tspan fill="#F3D5AC" class="cursor"> ▋</tspan></text>
+    </g>
+  </g>
+</g></svg>
