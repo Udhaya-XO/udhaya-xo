@@ -29,6 +29,8 @@ The code repositories above remain in my earlier `DINO-XO` portfolio. This profi
 ## Academic and learning project experience
 
 ### AWS VPC for private storage access
+[Architecture and validation plan](case-studies/aws-private-storage.md)
+
 - Designed public and private subnets, route tables and security groups.
 - Used an S3 gateway endpoint and IAM role to explore private access from EC2.
 - Explored Terraform as a repeatable approach to infrastructure setup.
