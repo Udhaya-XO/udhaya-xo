@@ -17,8 +17,8 @@ I am a 2026 engineering graduate from Bannari Amman Institute of Technology, int
 
 | Project | Recruiter focus | Source |
 | --- | --- | --- |
-| **Node.js CI/CD Pipeline** | DevOps, GitHub Actions, Docker, automated testing | [Repository](https://github.com/DINO-XO/nodejs-demo-app) |
-| **EduDesk – Student Support Ticket System** | Business workflows, ticket lifecycle, service metrics and reporting | [Repository](https://github.com/DINO-XO/HR) |
+| **Node.js CI/CD Pipeline** | DevOps, GitHub Actions, Docker, automated testing | [Repository](https://github.com/DINO-XO/nodejs-demo-app) · [Verification](PROJECTS.md#1-nodejs-cicd-pipeline) |
+| **EduDesk – Student Support Ticket System** | Business workflows, ticket lifecycle, service metrics and reporting | [Repository](https://github.com/DINO-XO/HR) · [BA case study](case-studies/edudesk-business-analysis.md) |
 | **Medical Lab Booking** | Java Spring Boot, React, REST APIs, role-based workflows | [Backend](https://github.com/DINO-XO/MEDICAL-LAB-BOOKING) · [Frontend](https://github.com/DINO-XO/MEDICAL-LAB-FRONT) |
 | **Personal Portfolio Website** | Product presentation, React, Vite, responsive UI | [Repository](https://github.com/DINO-XO/Portfolio) |
 
