@@ -1,4 +1,4 @@
-![Udhaya Prasath N — Full-Stack Development, Cloud & DevOps, and Business Analysis.](assets/profile-banner-balanced.svg)
+![Udhaya Prasath N — Full-Stack Development, Cloud & DevOps, and Business Analysis.](assets/profile-banner-cocoa.svg)
 
 # Udhaya Prasath N
 
@@ -12,48 +12,57 @@ I’m a Computer Science and Design graduate with three interests that fit toget
 
 ## Selected projects
 
-![How I approach projects: understand the problem, build the solution, validate and improve.](assets/workflow-strip.svg)
+A collection of practical software projects, cloud architecture studies and business analysis work. Select any project card to explore its repository.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/medical-lab-backend"><img src="assets/projects/medical-lab-backend.svg" width="560" alt="Medical Lab Booking – Backend"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/medical-lab-backend">Medical Lab Booking – Backend</a></strong><br>
-      Java, Spring Boot and relational APIs. Curated source and API documentation; build not yet verified.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/aws-private-storage"><img src="assets/projects/aws-private-storage.svg" width="560" alt="AWS Private Storage Access"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/aws-private-storage">AWS Private Storage Access</a></strong><br>
-      VPC, private EC2 connectivity, S3 endpoint and IAM. Architecture and proposed lab validation.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/edudesk-business-analysis"><img src="assets/projects/edudesk-business-analysis.svg" width="560" alt="EduDesk Business Analysis"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/edudesk-business-analysis">EduDesk Business Analysis</a></strong><br>
-      Requirements, process map, SLA reporting and synthetic KPIs; proposed UAT.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/medical-lab-frontend"><img src="assets/projects/medical-lab-frontend.svg" width="560" alt="Medical Lab Booking – Frontend"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/medical-lab-frontend">Medical Lab Booking – Frontend</a></strong><br>
-      React patient and technician workflows, API integration. Production build and lint passed.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/nodejs-cicd-pipeline"><img src="assets/projects/nodejs-cicd-pipeline.svg" width="560" alt="Node.js CI/CD Pipeline"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/nodejs-cicd-pipeline">Node.js CI/CD Pipeline</a></strong><br>
-      GitHub Actions, automated tests and Docker packaging. Local HTTP test passed.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Udhaya-XO/personal-portfolio"><img src="assets/projects/personal-portfolio.svg" width="560" alt="Personal Portfolio"></a><br>
-      <strong><a href="https://github.com/Udhaya-XO/personal-portfolio">Personal Portfolio</a></strong><br>
-      Responsive React interface and navigation. Production build passed.
-    </td>
-  </tr>
-</table>
+### Full-stack development
+
+[![Medical Lab Booking — Backend](assets/projects/cocoa-medical-lab-backend.svg)](https://github.com/Udhaya-XO/medical-lab-backend)
+
+Java, Spring Boot and relational APIs for medical lab workflows. Includes curated source and API documentation; build not yet verified.
+
+<br>
+
+[![Medical Lab Booking — Frontend](assets/projects/cocoa-medical-lab-frontend.svg)](https://github.com/Udhaya-XO/medical-lab-frontend)
+
+React patient and technician workflows with API integration. Production build and lint passed.
+
+---
+
+### Cloud & DevOps
+
+[![AWS Private Storage Access](assets/projects/cocoa-aws-private-storage.svg)](https://github.com/Udhaya-XO/aws-private-storage)
+
+Private EC2 connectivity to S3 using a VPC endpoint and IAM. Includes architecture design and proposed lab validation.
+
+<br>
+
+[![Node.js CI/CD Pipeline](assets/projects/cocoa-nodejs-cicd-pipeline.svg)](https://github.com/Udhaya-XO/nodejs-cicd-pipeline)
+
+GitHub Actions, automated tests and Docker packaging. Local HTTP test passed.
+
+---
+
+### Business analysis
+
+[![EduDesk Business Analysis](assets/projects/cocoa-edudesk-business-analysis.svg)](https://github.com/Udhaya-XO/edudesk-business-analysis)
+
+Requirements, process mapping, SLA reporting, synthetic KPIs and proposed user acceptance testing.
+
+---
+
+### Portfolio
+
+[![Personal Portfolio](assets/projects/cocoa-personal-portfolio.svg)](https://github.com/Udhaya-XO/personal-portfolio)
+
+Responsive React interface and navigation. Production build passed.
 
 Each project README includes its scope, setup, source attribution and verification notes. Architecture designs and analysis case studies are marked separately from tested implementations.
+
+---
+
+## How I approach projects
+
+![Understand requirements, build and integrate, validate and improve.](assets/workflow-cocoa.svg)
 
 ---
 
