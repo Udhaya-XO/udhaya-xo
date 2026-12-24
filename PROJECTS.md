@@ -21,10 +21,13 @@ Push / manual run → Node.js setup → Automated test command
 | --- | --- |
 | [Application server](https://github.com/DINO-XO/nodejs-demo-app/blob/main/app.js) | HTTP service and reusable server creation |
 | [Package scripts](https://github.com/DINO-XO/nodejs-demo-app/blob/main/package.json) | Local start and test entry points |
+| [HTTP response test](https://github.com/DINO-XO/nodejs-demo-app/blob/main/test.js) | Automated status-code and response-body checks |
 | [Dockerfile](https://github.com/DINO-XO/nodejs-demo-app/blob/main/Dockerfile) | Container packaging using a Node.js base image |
 | [GitHub Actions workflow](https://github.com/DINO-XO/nodejs-demo-app/blob/main/.github/workflows/main.yml) | Test gate, container build and authenticated registry publishing |
 
 **Run locally:** follow the original repository instructions for `npm start` and `npm test`.
+
+**Verification (24 Dec 2026):** the published application, package scripts and test file were retrieved and `npm test` was run against them with Node.js v24.24.0. The single HTTP response test passed (1 passed, 0 failed). The Docker image build, container registry publish and GitHub-hosted Actions run were not executed.
 
 **Scope:** This is a demo pipeline and source-code example, not evidence of a currently running production deployment or an AWS-hosted service. Registry publishing requires owner-configured credentials stored as repository secrets.
 
@@ -86,4 +89,4 @@ Push / manual run → Node.js setup → Automated test command
 
 The AWS private-storage and hospital SQL reporting exercises are described in the [profile README](README.md). Their dedicated source repositories or artifacts are not linked here until the original files are available.
 
-*This portfolio overview describes the linked source and its documented scope. It does not claim production deployments, customer usage, or independently verified build results.*
+*This portfolio overview describes the linked source and its documented scope. It does not claim production deployments, customer usage, or independently verified build results beyond the specific local test noted above.*
