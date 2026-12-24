@@ -2,9 +2,13 @@
 
 **Cloud & DevOps · Business Analysis · Computer Science & Design Graduate (2026)**
 
-Bannari Amman Institute of Technology | Open to entry-level roles in Bengaluru and Coimbatore
+Bannari Amman Institute of Technology | Open to entry-level opportunities
 
 I’m interested in reliable cloud infrastructure, automated software delivery, and improving business processes through data and technology.
+
+## Career focus
+
+Cloud Support Engineer · Junior Cloud / DevOps Engineer · Business Analyst · Product Analyst · Business Operations
 
 ## Project portfolio
 
@@ -30,6 +34,15 @@ I’m interested in reliable cloud infrastructure, automated software delivery, 
 | [Personal Portfolio](https://github.com/Udhaya-XO/personal-portfolio) | React, responsive design and project presentation |
 
 Each repository contains its own overview and documentation. The AWS and EduDesk repositories include portfolio design and analysis deliverables; verification and original-source provenance are documented in each repository.
+
+## Project verification highlights
+
+- Node.js: local automated HTTP test passed.
+- Medical Lab frontend: production build and lint checks passed.
+- Personal portfolio: production build passed.
+- EduDesk: synthetic dataset and KPI calculations independently checked; proposed UAT documented.
+
+The project READMEs distinguish tested results from architecture proposals and work still requiring validation.
 
 ## Technical skills
 
