@@ -1,46 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc">
-  <title id="title">Udhaya Prasath N — Professional portfolio</title>
-  <desc id="desc">A navy and teal banner identifying Udhaya Prasath N, a 2026 engineering graduate interested in full-stack development, cloud, DevOps and business analysis. An abstract network connects three focus areas: cloud, application development and analysis.</desc>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#0A1422"/>
-      <stop offset="1" stop-color="#143D4A"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" x2="1">
-      <stop stop-color="#30D5C8"/>
-      <stop offset="1" stop-color="#AEE6B8"/>
-    </linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" fill="none" stroke="#BDE9E4" stroke-opacity=".08" stroke-width="1"/>
-    </pattern>
-    <clipPath id="frame"><rect width="1200" height="284" rx="24"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="284" fill="url(#background)"/>
-    <rect x="770" width="430" height="284" fill="url(#grid)"/>
-    <circle cx="1195" cy="-18" r="190" fill="#51C5BC" opacity=".065"/>
-    <circle cx="1140" cy="290" r="135" fill="#AEE6B8" opacity=".045"/>
-    <path d="M731 0L796 284" stroke="#9CE6D9" stroke-opacity=".18" stroke-width="2"/>
-    <rect x="48" y="45" width="46" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="48" y="79" fill="#9EDBD8" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO · 2026</text>
-    <text x="48" y="139" fill="#F8FAFC" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing="-.9">Udhaya Prasath N</text>
-    <text x="50" y="180" fill="#8DE4D4" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600">Full-Stack Development  /  Cloud &amp; DevOps  /  Business Analysis</text>
-    <text x="50" y="220" fill="#C9D7E1" font-family="Arial,Helvetica,sans-serif" font-size="18">Open to entry-level opportunities</text>
-    <g transform="translate(793 35)">
-      <path d="M63 53H159L208 107H284M159 53L208 173H284M208 107V173" fill="none" stroke="#78D8CD" stroke-opacity=".58" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="159" cy="53" r="5" fill="#C1F1D8"/>
-      <circle cx="208" cy="107" r="5" fill="#78D8CD"/>
-      <circle cx="208" cy="173" r="5" fill="#78D8CD"/>
-      <rect x="8" y="24" width="112" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
-      <path d="M23 54c0-5 4-9 9-9 4 0 7 2 9 5 5-1 10 2 10 7 0 5-4 8-8 8H31c-5 0-8-4-8-11z" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linejoin="round"/>
-      <text x="83" y="58" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">CLOUD</text>
-      <rect x="255" y="78" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
-      <path d="M272 102h13m-7-6 7 6-7 6" fill="none" stroke="#9AE7DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="334" y="112" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">BUILD</text>
-      <rect x="255" y="145" width="124" height="58" rx="12" fill="#102838" stroke="#64C6BA" stroke-width="1.4"/>
-      <path d="M273 182v-10m8 10v-16m8 16v-23m8 23v-28" fill="none" stroke="#9AE7DD" stroke-width="3" stroke-linecap="round"/>
-      <text x="335" y="179" fill="#E6F8F6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">ANALYZE</text>
-    </g>
-    <rect x="0" y="278" width="1200" height="6" fill="url(#accent)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" role="img" aria-labelledby="title desc">
+<title id="title">Udhaya Prasath N — Full-stack developer</title>
+<desc id="desc">A graphite portfolio banner with a warm cream headline and an animated illustration of a frontend, API and database connected by a software development workflow. Full-stack development, cloud and data.</desc>
+<defs>
+  <clipPath id="frame"><rect width="1200" height="336" rx="19"/></clipPath>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#35403B" stroke-width=".65" opacity=".55"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101815"/><stop offset="1" stop-color="#1C2823"/></linearGradient>
+  <style>
+    .pulse{animation:pulse 5.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .flow{stroke-dasharray:4 12;animation:flow 7s linear infinite}
+    .cursor{animation:pulse 3.8s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes flow{to{stroke-dashoffset:-96}}
+    @media(prefers-reduced-motion:reduce){.flow,.pulse,.cursor{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="336" fill="url(#bg)"/>
+  <rect x="731" y="0" width="469" height="336" fill="url(#grid)"/>
+  <path d="M727 0V336" stroke="#4D5A51" stroke-opacity=".8"/>
+  <rect x="0" width="7" height="336" fill="#D2E888"/>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="500" letter-spacing="1.8">
+    <rect x="43" y="40" width="28" height="28" rx="7" fill="#D2E888"/>
+    <path d="M50 47v9c0 3 2 5 6 5s6-2 6-5v-9M65 47v14" stroke="#18241B" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <text x="83" y="59" fill="#C5DBAA">UDHAYA-XO / PORTFOLIO</text>
+    <text x="683" y="60" text-anchor="end" fill="#90A397">2026</text>
   </g>
-</svg>
+  <text x="43" y="132" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700" letter-spacing="-2" fill="#F3F2E9">Udhaya Prasath N</text>
+  <text x="47" y="177" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" letter-spacing="-.45" fill="#D2E888">Full-Stack Developer</text>
+  <text x="47" y="216" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#CCD5CB">Building useful applications, from interface to infrastructure.</text>
+  <line x1="46" y1="249" x2="682" y2="249" stroke="#44554A"/>
+  <g font-family="ui-monospace,Consolas,Liberation Mono,monospace" font-size="13" font-weight="500" letter-spacing=".4">
+    <text x="47" y="278" fill="#99AEA0">JAVA / REACT / SQL</text>
+    <circle cx="229" cy="274" r="2.5" fill="#8F9C92"/>
+    <text x="244" y="278" fill="#C5D1C7">CLOUD &amp; DEVOPS</text>
+    <circle cx="413" cy="274" r="2.5" fill="#8F9C92"/>
+    <text x="428" y="278" fill="#C5D1C7">BUSINESS &amp; DATA</text>
+  </g>
+  <g transform="translate(760 38)">
+    <rect width="397" height="260" rx="13" fill="#111916" stroke="#53675A" stroke-width="1.2"/>
+    <rect width="397" height="39" rx="13" fill="#26352D"/>
+    <path d="M0 39H397" stroke="#47584D"/>
+    <g fill="#819587"><circle cx="17" cy="19" r="4"/><circle cx="31" cy="19" r="4"/><circle cx="45" cy="19" r="4"/></g>
+    <text x="70" y="24" fill="#AEC1B2" font-family="ui-monospace,Consolas,Liberation Mono,monospace" font-size="12">~/developer-workbench</text>
+    <text x="378" y="24" text-anchor="end" fill="#D2E888" font-family="ui-monospace,Consolas,monospace" font-size="11">v.01</text>
+    <g transform="translate(20 58)">
+      <text x="0" y="0" fill="#9BAEA0" font-size="11" font-family="ui-monospace,Consolas,monospace" letter-spacing="1">APPLICATION ARCHITECTURE</text>
+      <path d="M47 69H178 M263 69V135H178 M178 69V135" stroke="#68816D" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+      <path class="flow" d="M47 69H178H263V135H178" stroke="#D2E888" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <g transform="translate(0 31)">
+        <rect width="95" height="76" rx="8" fill="#1D2B24" stroke="#758F79"/>
+        <rect x="12" y="12" width="24" height="19" rx="3" fill="none" stroke="#D2E888" stroke-width="1.6"/>
+        <path d="M12 18H36M16 15H19" stroke="#D2E888" stroke-width=".9"/>
+        <text x="12" y="48" fill="#EDF1E5" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">UI</text>
+        <text x="12" y="63" fill="#A9BBAA" font-family="ui-monospace,Consolas,monospace" font-size="11">React</text>
+      </g>
+      <g transform="translate(132 31)">
+        <rect width="95" height="76" rx="8" fill="#1D2B24" stroke="#758F79"/>
+        <path d="M22 12l-9 8 9 8m9-16 9 8-9 8m-5-16-5 16" stroke="#D2E888" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <text x="12" y="48" fill="#EDF1E5" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">API</text>
+        <text x="12" y="63" fill="#A9BBAA" font-family="ui-monospace,Consolas,monospace" font-size="11">Java</text>
+      </g>
+      <g transform="translate(252 31)">
+        <rect width="104" height="76" rx="8" fill="#1D2B24" stroke="#758F79"/>
+        <ellipse cx="25" cy="14" rx="13" ry="5" fill="none" stroke="#D2E888" stroke-width="1.6"/>
+        <path d="M12 14v12c0 3 6 5 13 5s13-2 13-5V14M12 20c0 3 6 5 13 5s13-2 13-5" fill="none" stroke="#D2E888" stroke-width="1.3"/>
+        <text x="12" y="48" fill="#EDF1E5" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">DATA</text>
+        <text x="12" y="63" fill="#A9BBAA" font-family="ui-monospace,Consolas,monospace" font-size="11">SQL</text>
+      </g>
+      <rect x="108" y="126" width="142" height="38" rx="7" fill="#293C2F" stroke="#68816D"/>
+      <circle cx="122" cy="145" r="4" fill="#D2E888" class="pulse"/>
+      <text x="132" y="149" fill="#D3E6BE" font-family="ui-monospace,Consolas,monospace" font-size="11">TEST &amp; ITERATE</text>
+      <text x="0" y="183" fill="#98B1A1" font-family="ui-monospace,Consolas,monospace" font-size="11">$ build with purpose<tspan fill="#D2E888" class="cursor"> ▋</tspan></text>
+    </g>
+  </g>
+</g></svg>
