@@ -16,13 +16,11 @@ A collection of practical software projects, cloud architecture studies and busi
 
 ### Full-stack development
 
-[![Medical Lab Booking — Backend](assets/projects/cocoa-medical-lab-backend.svg)](https://github.com/Udhaya-XO/medical-lab-backend)
+<a href="https://github.com/Udhaya-XO/medical-lab-backend"><img src="assets/projects/cocoa-medical-lab-backend.svg" alt="Medical Lab Booking — Backend" width="580"></a>
 
 Java, Spring Boot and relational APIs for medical lab workflows. Includes curated source and API documentation; build not yet verified.
 
-<br>
-
-[![Medical Lab Booking — Frontend](assets/projects/cocoa-medical-lab-frontend.svg)](https://github.com/Udhaya-XO/medical-lab-frontend)
+<a href="https://github.com/Udhaya-XO/medical-lab-frontend"><img src="assets/projects/cocoa-medical-lab-frontend.svg" alt="Medical Lab Booking — Frontend" width="580"></a>
 
 React patient and technician workflows with API integration. Production build and lint passed.
 
@@ -30,13 +28,11 @@ React patient and technician workflows with API integration. Production build an
 
 ### Cloud & DevOps
 
-[![AWS Private Storage Access](assets/projects/cocoa-aws-private-storage.svg)](https://github.com/Udhaya-XO/aws-private-storage)
+<a href="https://github.com/Udhaya-XO/aws-private-storage"><img src="assets/projects/cocoa-aws-private-storage.svg" alt="AWS Private Storage Access" width="580"></a>
 
 Private EC2 connectivity to S3 using a VPC endpoint and IAM. Includes architecture design and proposed lab validation.
 
-<br>
-
-[![Node.js CI/CD Pipeline](assets/projects/cocoa-nodejs-cicd-pipeline.svg)](https://github.com/Udhaya-XO/nodejs-cicd-pipeline)
+<a href="https://github.com/Udhaya-XO/nodejs-cicd-pipeline"><img src="assets/projects/cocoa-nodejs-cicd-pipeline.svg" alt="Node.js CI/CD Pipeline" width="580"></a>
 
 GitHub Actions, automated tests and Docker packaging. Local HTTP test passed.
 
@@ -44,7 +40,7 @@ GitHub Actions, automated tests and Docker packaging. Local HTTP test passed.
 
 ### Business analysis
 
-[![EduDesk Business Analysis](assets/projects/cocoa-edudesk-business-analysis.svg)](https://github.com/Udhaya-XO/edudesk-business-analysis)
+<a href="https://github.com/Udhaya-XO/edudesk-business-analysis"><img src="assets/projects/cocoa-edudesk-business-analysis.svg" alt="EduDesk Business Analysis" width="580"></a>
 
 Requirements, process mapping, SLA reporting, synthetic KPIs and proposed user acceptance testing.
 
@@ -52,7 +48,7 @@ Requirements, process mapping, SLA reporting, synthetic KPIs and proposed user a
 
 ### Portfolio
 
-[![Personal Portfolio](assets/projects/cocoa-personal-portfolio.svg)](https://github.com/Udhaya-XO/personal-portfolio)
+<a href="https://github.com/Udhaya-XO/personal-portfolio"><img src="assets/projects/cocoa-personal-portfolio.svg" alt="Personal Portfolio" width="580"></a>
 
 Responsive React interface and navigation. Production build passed.
 
