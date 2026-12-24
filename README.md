@@ -1,16 +1,18 @@
-![Udhaya Prasath N | Full-Stack Development | Cloud & DevOps | Business Analysis](assets/profile-banner.svg)
+![Udhaya Prasath N — Full-Stack Developer. Java, React and SQL; cloud, DevOps, business and data.](assets/profile-banner.svg)
 
 # Udhaya Prasath N
 
 **B.E. Computer Science & Design (2026) · Bannari Amman Institute of Technology**
 
-I’m interested in building full-stack applications, dependable cloud infrastructure and practical technology solutions that address business needs. My portfolio combines application development, cloud architecture, automated delivery and evidence-based process analysis.
+I enjoy working across the stack: turning a requirement into an interface, connecting it to an API and database, and checking that the pieces work together. I’m also exploring cloud infrastructure and automated delivery, with an interest in how software improves real business workflows.
 
 [LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [All repositories](https://github.com/Udhaya-XO?tab=repositories) · [Portfolio website source](https://github.com/Udhaya-XO/personal-portfolio)
 
 ---
 
-## Featured work
+## Selected projects
+
+![My development approach: understand the problem, build the application, then validate and improve.](assets/workflow-strip.svg)
 
 ### Full-stack development
 
@@ -33,7 +35,7 @@ I’m interested in building full-stack applications, dependable cloud infrastru
 | :--- | :--- | :--- |
 | **[EduDesk Business Analysis](https://github.com/Udhaya-XO/edudesk-business-analysis)** | Requirements, support workflows, SLA tracking and operational reporting | Process map, independently checked synthetic KPIs and proposed UAT |
 
-Project READMEs describe scope, original-source attribution, setup and verification. Architecture and analysis deliverables are clearly distinguished from executed tests; no production deployments are claimed.
+Each project README includes its scope, setup, source attribution and verification notes. Architecture designs and analysis case studies are marked separately from tested implementations.
 
 ---
 
@@ -52,8 +54,8 @@ Project READMEs describe scope, original-source attribution, setup and verificat
 - **AWS training**, Java Home (2026)
 - **Java Basics**, HackerRank (2026)
 
-## Career focus
+## What I’m working toward
 
-Open to entry-level Full-Stack Development, Software Development, Cloud Engineering, DevOps, Business Analysis, Product Analysis and Business Operations opportunities.
+Entry-level full-stack and software development, with growing interests in cloud engineering, DevOps and business analysis.
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/udhaya-prasath-n-a94006454/) · [Explore GitHub projects](https://github.com/Udhaya-XO?tab=repositories)
