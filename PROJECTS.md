@@ -89,6 +89,12 @@ Push / manual run → Node.js setup → Automated test command
 
 ## Further project evidence
 
-The [AWS private-storage architecture and validation plan](case-studies/aws-private-storage.md) documents the learning exercise. The hospital SQL reporting exercise is described in the [profile README](README.md). Their original source repositories or deployment artifacts are not linked here until those files are available.
+The [AWS private-storage architecture and validation plan](case-studies/aws-private-storage.md) documents the learning exercise. The following résumé-listed learning and academic exercises have no verified dedicated source repository in this portfolio yet:
+
+- **Flask CI/CD workflow:** Dockerized Flask, GitHub Actions testing, and planned EC2 deployment checks.
+- **Hospital SQL reporting:** relational data across patient, staff, appointment and billing modules, with 8+ tables and 15+ reporting queries; source and results have not been independently checked.
+- **Aadhaar awareness portal:** React, Java, Spring Boot and REST integration; investigated a mismatch between API output and frontend consumers.
+
+Original source or deployment artifacts are not linked for these exercises until they become available.
 
 *This portfolio overview describes the linked source and its documented scope. It does not claim production deployments, customer usage, or independently verified build results beyond the specific local test noted above.*
