@@ -1,4 +1,4 @@
-![Udhaya Prasath N — Full-Stack Development, Cloud & DevOps, and Business Analysis.](assets/profile-banner.svg)
+![Udhaya Prasath N — Full-Stack Development, Cloud & DevOps, and Business Analysis.](assets/profile-banner-balanced.svg)
 
 # Udhaya Prasath N
 
